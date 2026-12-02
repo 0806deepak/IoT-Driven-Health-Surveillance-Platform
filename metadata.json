@@ -1,0 +1,6 @@
+{
+  "name": "MedGuard IoT — Health Surveillance & Robotic Care",
+  "description": "IoT-driven patient health surveillance platform with real-time cloud analytics, autonomous robotic medicine delivery, automated user feedback optimization, push notifications, and offline PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
